@@ -32,7 +32,20 @@ class ListNode{
     ListNode(int x, ListNode *next) : data(x), next(next) {}
 };
 */
+#include <iostream>
+using namespace std;
 
+class ListNode{
+  public:
+    int data;
+    ListNode *next;
+
+    ListNode() : data(0), next(nullptr) {}
+
+    ListNode(int x) : data(x), next(nullptr) {}
+
+    ListNode(int x, ListNode *next) : data(x), next(next) {}
+};
 class Solution {
 public:
 
